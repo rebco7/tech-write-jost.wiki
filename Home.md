@@ -12,3 +12,5 @@
 
 
 Welcome to the tech-write-jost wiki!
+
+[text that will be displayed for email address](mailto:email@address.com)
