@@ -1,3 +1,8 @@
+Table contents 
+1. [Heading 1](#Heading-1)
+2. [Heading 2](#Heading-2)
+3. [Final heading](#Final-heading)
+
 # Heading 1
 
 | Fruit| Veg | Meat |
@@ -8,7 +13,7 @@
 
 ## Heading 2
 
-### Heading 3
+### Final Heading
 
 ![image](https://github.com/rebco7/tech-write-jost/blob/main/bird.jpg)
 
